@@ -1,0 +1,479 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\orderspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\ordereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\ordereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeeeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeeeditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeeaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeeaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeeeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeeeditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\employeeaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\employeeaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\productaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\productaddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\productspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\producteditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\producteditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\productspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\productaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\productaddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\producteditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\producteditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\supplieraddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\supplieraddpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\suppliereditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\suppliereditpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\suppliereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\suppliereditpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|c:\\users\\admin.ldpk\\downloads\\solo\\solo\\views\\supplieraddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B7142BEA-A06C-4769-A2D6-1336B3E1CEF4}|SOLO\\SOLO.csproj|solutionrelative:solo\\views\\supplieraddpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.g.i.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeDocumentMoniker": "SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "RelativeToolTip": "SOLO\\obj\\Debug\\net9.0-windows10.0.19041.0\\win10-x64\\Platforms\\Windows\\App.g.i.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAUwD4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:01:20.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\OrderEditPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\OrderEditPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\OrderEditPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\OrderEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:57:40.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrdersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\OrdersPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\OrdersPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\OrdersPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\OrdersPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:57:38.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\App.xaml",
+              "RelativeDocumentMoniker": "SOLO\\App.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\App.xaml",
+              "RelativeToolTip": "SOLO\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:56:41.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\AppShell.xaml.cs",
+              "RelativeToolTip": "SOLO\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:56:38.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "SOLO\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\MauiProgram.cs",
+              "RelativeToolTip": "SOLO\\MauiProgram.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:56:34.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\AppShell.xaml",
+              "RelativeDocumentMoniker": "SOLO\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\AppShell.xaml",
+              "RelativeToolTip": "SOLO\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:49:50.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeEditPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeeEditPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeEditPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\EmployeeEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:36:29.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeesPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeesPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeesPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\EmployeesPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:31:14.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\MainPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\MainPage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwDAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:16:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\MainPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\MainPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\MainPage.xaml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:39:52.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\App.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\App.xaml.cs",
+              "RelativeToolTip": "SOLO\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:56:43.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EmployeeEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeeEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeEditPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\EmployeeEditPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:37:05.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeAddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeAddPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeeAddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeAddPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\EmployeeAddPage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowC4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:34:37.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EmployeeAddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeAddPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeeAddPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeeAddPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\EmployeeAddPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:33:27.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeesPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\EmployeesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\EmployeesPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\EmployeesPage.xaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAADwvycAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:32:16.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProductEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductEditPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\ProductEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:24:27.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductEditPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductEditPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductEditPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\ProductEditPage.xaml",
+              "ViewState": "AgIAABQAAAAAAAAAAIBJwDIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:23:28.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductAddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductAddPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductAddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductAddPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\ProductAddPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:22:15.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductAddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductAddPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductAddPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductAddPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\ProductAddPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:21:07.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductsPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductsPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\ProductsPage.xaml.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAA9wCsAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:19:51.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductsPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\ProductsPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\ProductsPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\ProductsPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:17:50.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SuppliersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SuppliersPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\SuppliersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SuppliersPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\SuppliersPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:15:53.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SupplierEditPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierEditPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\SupplierEditPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierEditPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\SupplierEditPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:14:30.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SupplierEditPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierEditPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\SupplierEditPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierEditPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\SupplierEditPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-05T06:12:21.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SupplierAddPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierAddPage.xaml.cs",
+              "RelativeDocumentMoniker": "SOLO\\Views\\SupplierAddPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierAddPage.xaml.cs",
+              "RelativeToolTip": "SOLO\\Views\\SupplierAddPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:10:28.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SupplierAddPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierAddPage.xaml",
+              "RelativeDocumentMoniker": "SOLO\\Views\\SupplierAddPage.xaml",
+              "ToolTip": "C:\\Users\\Admin.LDPK\\Downloads\\SOLO\\SOLO\\Views\\SupplierAddPage.xaml",
+              "RelativeToolTip": "SOLO\\Views\\SupplierAddPage.xaml",
+              "ViewState": "AgIAAAkAAAAAAAAAAIBJwBYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T06:25:57.573Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
